@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/deribit/__init__.py
+src/deribit/auth.py
+src/deribit/rest.py
+src/deribit/ws.py
+src/deribit_options_client.egg-info/PKG-INFO
+src/deribit_options_client.egg-info/SOURCES.txt
+src/deribit_options_client.egg-info/dependency_links.txt
+src/deribit_options_client.egg-info/requires.txt
+src/deribit_options_client.egg-info/top_level.txt
+tests/test_client.py
